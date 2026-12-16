@@ -2,6 +2,11 @@ Here's a professional README you can place directly into your GitHub repository:
 
 # Face Detection & Emotion Classification
 
+<p align="center">
+  <img src="assets/emotion-classification.svg" alt="Emotion_Classification project overview" width="100%" />
+</p>
+
+
 A deep learning project for **real-time face detection and emotion classification** using computer vision and convolutional neural networks (CNNs). The system detects human faces from images, video streams, or webcam input and predicts the corresponding emotional state.
 
 ## Features
