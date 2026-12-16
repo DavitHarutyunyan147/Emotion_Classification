@@ -237,15 +237,12 @@ Predicted Emotion
 
 ## Original Project
 
-Original project credit: **Albert Zaqaryan**.
+Original project credit: **Davit Harutyunyan**.
 
 ## Maintainer
 
 **Davit Harutyunyan** — [GitHub Profile](https://github.com/DavitHarutyunyan147)
 
-GitHub Repository:
-
-[Face Detection & Emotion Classification Repository](https://github.com/AlbertZaqaryan/Face_Detection_Emotion_Classification?utm_source=chatgpt.com)
 
 ---
 
