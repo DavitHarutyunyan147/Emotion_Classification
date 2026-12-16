@@ -100,8 +100,8 @@ Face_Detection_Emotion_Classification/
 Clone the repository:
 
 ```bash
-git clone https://github.com/AlbertZaqaryan/Face_Detection_Emotion_Classification.git
-cd Face_Detection_Emotion_Classification
+git clone https://github.com/DavitHarutyunyan147/Emotion_Classification.git
+cd Emotion_Classification
 ```
 
 Create a virtual environment:
@@ -235,9 +235,13 @@ Predicted Emotion
 
 ---
 
-## Author
+## Original Project
 
-**Albert Zaqaryan**
+Original project credit: **Albert Zaqaryan**.
+
+## Maintainer
+
+**Davit Harutyunyan** — [GitHub Profile](https://github.com/DavitHarutyunyan147)
 
 GitHub Repository:
 
